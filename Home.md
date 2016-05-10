@@ -6,8 +6,8 @@
 
 C'est le lieu d'échange des informations du club
 
-Les informations sont ici : [[Informations]]
+1. Les informations sont ici : [[Informations]]
 
-Les rendez vous sont ici : [[Rendez-Vous]]
+1. Les rendez vous sont ici : [[Rendez-Vous]]
 
-Les Trucs et Astuces sont ici : [[Trucs & Astuces]]
+1. Les Trucs et Astuces sont ici : [[Trucs & Astuces]]
