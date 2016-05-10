@@ -1,1 +1,1 @@
-footer
+_Ne pas oublier d'envoyer un mail pour signaler les modifications_
