@@ -2,7 +2,7 @@
 
 # Hebdomadaires   
 
-Tous les lundis au Club à 13h00.
+Tous les lundi au Club à 13h00.
 
 
 # Spéciaux 
